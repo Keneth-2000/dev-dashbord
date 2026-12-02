@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dev Lab | Learning Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <span class="logo">Dev Lab</span>
+      <nav class="nav">
+        <ul>
+          <li>
+            <a href="#"><img src="./img-svg/chart-line.svg" alt="" />Journey</a>
+          </li>
+          <li>
+            <a href="#"><img src="./img-svg/folder.svg" alt="" />Projects</a>
+          </li>
+          <li>
+            <a href="#"><img src="./img-svg/note-text.svg" alt="" />Notes</a>
+          </li>
+          <li>
+            <a href="#"
+              ><img
+                src="./img-svg/book-open-page-variant.svg"
+                alt=""
+              />Resources</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </aside>
+    <header class="header">
+      <search class="search-bar">
+        <img src="./img-svg/search-web.svg" alt="research button" />
+        <input
+          type="search"
+          placeholder="Search a project or topic..."
+          aria-label="Search a project or topic"
+        />
+      </search>
+      <div class="header-actions">
+        <div class="user-info">
+          <img
+            class="user-avatar"
+            src="./img-svg/e2b7ffc36abbaea0f0a1d5dba1a5ed74.jpg"
+            alt=""
+            width="36"
+            height="36"
+          />
+          <div class="user-details">
+            <span class="user-name">Keneth Le Roy Godson</span>
+            <span class="user-role">Web Developer</span>
+          </div>
+        </div>
+        <button type="button" class="btn-primary">New project</button>
+      </div>
+    </header>
+    <main class="main-content">
+      <section class="projects-section">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3>CraftCode registration page</h3>
+            <p class="project-description">
+              HTML, CSS and Flexbox. Built from a design mockup.
+            </p>
+            <span class="project-status status-done">Done</span>
+          </article>
+
+          <article class="project-card">
+            <h3>Admin Dashboard</h3>
+            <p class="project-description">
+              The Odin Project, built with CSS Grid.
+            </p>
+            <span class="project-status status-upcoming">Upcoming</span>
+          </article>
+
+          <article class="project-card">
+            <h3>CraftCode mobile version</h3>
+            <p class="project-description">
+              Make the page readable on phones with media queries.
+            </p>
+            <span class="project-status status-todo">To do</span>
+          </article>
+
+          <article class="project-card">
+            <h3>Learning Python</h3>
+            <p class="project-description">
+              12-month plan, from beginner to junior developer.
+            </p>
+            <span class="project-status status-default">[Status]</span>
+          </article>
+        </div>
+      </section>
+
+      <aside class="widgets-panel">
+        <section class="widget-card">
+          <h2 class="widget-title">Next goals</h2>
+          <ul class="widget-list">
+            <li>Finish the Admin Dashboard with Grid</li>
+            <li>Fix the photo credit links</li>
+            <li>Add the mobile version of CraftCode</li>
+          </ul>
+        </section>
+
+        <section class="widget-card">
+          <h2 class="widget-title">Current topics</h2>
+          <ul class="widget-list">
+            <li>CSS Grid</li>
+            <li>Media queries</li>
+            <li>Git: regular commits</li>
+          </ul>
+        </section>
+      </aside>
+    </main>
+  </body>
+</html>
